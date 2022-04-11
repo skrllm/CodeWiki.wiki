@@ -38,6 +38,3 @@ private void Initialize()
   }
 ```
 </details>
-
-### 3. Необходимо отлавливать принудительно выброшенные исключения.   
-```throw new Exception()``` т.д.
